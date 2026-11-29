@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BAGRO Limited | Automate. Defend. Survive.</title>
+  <meta name="description" content="Bengal Automation & General Research Organisation Limited (BAGRO). Indigenous UAV innovations, autonomous defense systems, precision targeting, and patented Bangla voice-command drones." />
+  <meta name="keywords" content="BAGRO Limited, UAV Bangladesh, drone Bangladesh, ULKA interceptor, MEGHDOOT VTOL, BAGRO-Vision smart helmet, SHIKRA targeting, ACHARJO Bangla voice drone" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Hidden SVG Sprite Definitions -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none;" aria-hidden="true">
+    <symbol id="icon-arrow-tr" viewBox="0 0 12 12" fill="none">
+      <path d="M2.2 9.8L9.8 2.2M9.8 2.2H3.5M9.8 2.2V8.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+    </symbol>
+    <symbol id="icon-arrow-down" viewBox="0 0 16 16" fill="none">
+      <path d="M8 2.5V13.5M8 13.5L3.5 9M8 13.5L12.5 9" stroke="currentColor" stroke-width="1.35" stroke-linecap="square" />
+    </symbol>
+    <symbol id="icon-search" viewBox="0 0 18 18" fill="none">
+      <circle cx="7.75" cy="7.75" r="5.5" stroke="currentColor" stroke-width="1.4" />
+      <path d="M12 12L16.25 16.25" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+    </symbol>
+    <symbol id="icon-bagro-mark" viewBox="0 0 40 24" fill="none">
+      <!-- Tactical stylized winged-crest mark inspired by BAGRO's winged tiger insignia -->
+      <path d="M1 7.5L12.5 7.5L15 11.5H4.5L1 7.5Z" fill="currentColor" />
+      <path d="M4.5 13H14L15.8 16H7.5L4.5 13Z" fill="currentColor" opacity="0.72" />
+      <path d="M39 7.5L27.5 7.5L25 11.5H35.5L39 7.5Z" fill="currentColor" />
+      <path d="M35.5 13H26L24.2 16H32.5L35.5 13Z" fill="currentColor" opacity="0.72" />
+      <path d="M20 2L25.5 12L20 22L14.5 12L20 2Z" stroke="currentColor" stroke-width="1.6" />
+      <path d="M20 7.2L22.6 12L20 16.8L17.4 12L20 7.2Z" fill="#FFFFFF" />
+    </symbol>
+  </svg>
+
+  <!-- Global Backdrop Blur Overlay for Mega-Menus & Search -->
+  <div id="nav-overlay" class="nav-overlay" aria-hidden="true"></div>
+
+  <!-- Smart-Sticky Frosted Navigation Bar (72px) -->
+  <header id="site-header" class="site-header">
+    <div class="nav-bar">
+      <a href="#home" class="brand-link" data-nav="home" aria-label="BAGRO Limited Home">
+        <img class="brand-mark" src="assets/logo.png" alt="BAGRO logo" />
+        <span class="brand-wordmark">BAGRO</span>
+      </a>
+
+      <nav class="nav-center" aria-label="Primary Navigation">
+        <button type="button" class="nav-trigger" data-drawer="air" aria-expanded="false">Air</button>
+        <button type="button" class="nav-trigger" data-drawer="land" aria-expanded="false">Land</button>
+        <button type="button" class="nav-trigger" data-drawer="autonomy" aria-expanded="false">Autonomy</button>
+        <a href="#systems" class="nav-link" data-scroll="systems">Systems</a>
+        <a href="#recognition" class="nav-link" data-scroll="recognition">Recognition</a>
+      </nav>
+
+      <div class="nav-right">
+        <button type="button" class="nav-trigger nav-search-btn" data-drawer="search" aria-expanded="false">
+          <span>Search</span>
+        </button>
+        <button type="button" class="nav-trigger nav-company-btn" data-drawer="company" aria-expanded="false">
+          <span>Company</span>
+          <span class="plus-glyph" aria-hidden="true">+</span>
+        </button>
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Open Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mega-Menu Drawer: AIR DOMAIN -->
+    <div class="mega-drawer" id="drawer-air" data-drawer-panel="air" aria-hidden="true">
+      <div class="mega-grid">
+        <div class="mega-col-intro">
+          <p class="eyebrow">AIR DOMAIN</p>
+          <p class="mega-blurb">Indigenous unmanned aerial systems built for rapid air-defense interception, long-range medical VTOL delivery, and hands-free voice-guided flight.</p>
+        </div>
+        <div class="mega-col-caps">
+          <h6 class="mega-domain-title">Air</h6>
+          <ul class="mega-cap-list">
+            <li><button type="button" class="cap-item is-active" data-cap-group="air-defense"><span class="cap-plus">+</span> Air Defense &amp; Counter-UAS</button></li>
+            <li><button type="button" class="cap-item" data-cap-group="air-vtol"><span class="cap-plus">+</span> Tail-Sitter VTOL Logistics</button></li>
+            <li><button type="button" class="cap-item" data-cap-group="air-voice"><span class="cap-plus">+</span> Voice-Guided Tactical Flight</button></li>
+          </ul>
+        </div>
+        <div class="mega-col-systems">
+          <p class="eyebrow">FEATURED SYSTEMS</p>
+          <ul class="mega-system-list" data-systems-target="air">
+            <li><a href="#system/ulka" class="mega-sys-link" data-system="ulka">ULKA <span class="mono-tag">[INTERCEPTOR]</span></a></li>
+            <li><a href="#system/meghdoot" class="mega-sys-link" data-system="meghdoot">MEGHDOOT <span class="mono-tag">[VTOL]</span></a></li>
+            <li><a href="#system/acharjo" class="mega-sys-link" data-system="acharjo">ACHARJO <span class="mono-tag">[VOICE UAV]</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mega-Menu Drawer: LAND & SOLDIER DOMAIN -->
+    <div class="mega-drawer" id="drawer-land" data-drawer-panel="land" aria-hidden="true">
+      <div class="mega-grid">
+        <div class="mega-col-intro">
+          <p class="eyebrow">LAND &amp; SOLDIER DOMAIN</p>
+          <p class="mega-blurb">Equipping frontline personnel with real-time augmented reality situational awareness and operator-friendly precision target selection.</p>
+        </div>
+        <div class="mega-col-caps">
+          <h6 class="mega-domain-title">Land</h6>
+          <ul class="mega-cap-list">
+            <li><button type="button" class="cap-item is-active" data-cap-group="land-ar"><span class="cap-plus">+</span> Soldier Augmented Reality</button></li>
+            <li><button type="button" class="cap-item" data-cap-group="land-target"><span class="cap-plus">+</span> Precision Target Acquisition</button></li>
+          </ul>
+        </div>
+        <div class="mega-col-systems">
+          <p class="eyebrow">FEATURED SYSTEMS</p>
+          <ul class="mega-system-list" data-systems-target="land">
+            <li><a href="#system/bagro-vision" class="mega-sys-link" data-system="bagro-vision">BAGRO-Vision <span class="mono-tag">[AR HELMET]</span></a></li>
+            <li><a href="#system/shikra" class="mega-sys-link" data-system="shikra">SHIKRA <span class="mono-tag">[TARGETING]</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mega-Menu Drawer: AUTONOMY & AI -->
+    <div class="mega-drawer" id="drawer-autonomy" data-drawer-panel="autonomy" aria-hidden="true">
+      <div class="mega-grid">
+        <div class="mega-col-intro">
+          <p class="eyebrow">AUTONOMY &amp; INTELLIGENCE</p>
+          <p class="mega-blurb">Software-defined targeting recognition and patented Bengali speech-command interfaces engineered in Bangladesh for civil and military operations.</p>
+        </div>
+        <div class="mega-col-caps">
+          <h6 class="mega-domain-title">Autonomy</h6>
+          <ul class="mega-cap-list">
+            <li><button type="button" class="cap-item is-active" data-cap-group="auto-cv"><span class="cap-plus">+</span> Indexed Target Recognition</button></li>
+            <li><button type="button" class="cap-item" data-cap-group="auto-asr"><span class="cap-plus">+</span> Patented Bangla Speech Control</button></li>
+          </ul>
+        </div>
+        <div class="mega-col-systems">
+          <p class="eyebrow">PLATFORMS</p>
+          <ul class="mega-system-list" data-systems-target="autonomy">
+            <li><a href="#system/shikra" class="mega-sys-link" data-system="shikra">SHIKRA <span class="mono-tag">[CV-AI]</span></a></li>
+            <li><a href="#system/acharjo" class="mega-sys-link" data-system="acharjo">ACHARJO <span class="mono-tag">[PATENTED]</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mega-Menu Drawer: COMPANY + -->
+    <div class="mega-drawer" id="drawer-company" data-drawer-panel="company" aria-hidden="true">
+      <div class="mega-company-grid">
+        <div class="mega-col-intro">
+          <p class="eyebrow">BENGAL AUTOMATION &amp; GENERAL RESEARCH ORGANISATION LIMITED</p>
+          <p class="mega-blurb">Pioneering sovereign aerospace automation, defense interception, and tactical UAV systems from Bangladesh. Automate. Defend. Survive.</p>
+          <div class="mega-contact-block">
+            <p class="eyebrow">CONTACT</p>
+            <a href="tel:+8801684124223" class="link-btn">
+              <span>+880 1684-124223</span>
+              <svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg>
+            </a>
+          </div>
+          <div class="mega-social-row">
+            <a href="https://youtube.com/@tigeraviation" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YT</a>
+            <a href="https://www.facebook.com/share/1DLshdPjLV/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">FB</a>
+            <a href="https://bagroltd.com" target="_blank" rel="noopener noreferrer" aria-label="Website">WEB</a>
+          </div>
+        </div>
+        <div class="mega-company-col">
+          <p class="eyebrow">COMPANY</p>
+          <ul>
+            <li><a href="#recognition" data-scroll="recognition"><span class="cap-plus">+</span> Success Stories</a></li>
+            <li><a href="#recognition" data-scroll="recognition"><span class="cap-plus">+</span> Army Recognition</a></li>
+            <li><a href="#recognition" data-scroll="recognition"><span class="cap-plus">+</span> GoB Patent Grant</a></li>
+            <li><a href="#recognition" data-scroll="recognition"><span class="cap-plus">+</span> Media &amp; Press</a></li>
+          </ul>
+        </div>
+        <div class="mega-company-col">
+          <p class="eyebrow">SYSTEMS</p>
+          <ul>
+            <li><a href="#system/ulka" data-system="ulka"><span class="cap-plus">+</span> ULKA Interceptor</a></li>
+            <li><a href="#system/meghdoot" data-system="meghdoot"><span class="cap-plus">+</span> MEGHDOOT Delivery</a></li>
+            <li><a href="#system/bagro-vision" data-system="bagro-vision"><span class="cap-plus">+</span> BAGRO-Vision Helmet</a></li>
+            <li><a href="#system/shikra" data-system="shikra"><span class="cap-plus">+</span> SHIKRA Targeting</a></li>
+            <li><a href="#system/acharjo" data-system="acharjo"><span class="cap-plus">+</span> ACHARJO Voice Drone</a></li>
+          </ul>
+        </div>
+        <div class="mega-company-col">
+          <p class="eyebrow">RESOURCES</p>
+          <ul>
+            <li><a href="assets/brochure.pdf" download="BAGRO-Limited-Brochure.pdf"><span class="cap-plus">+</span> Download Brochure (PDF)</a></li>
+            <li><a href="https://youtube.com/@tigeraviation" target="_blank" rel="noopener noreferrer"><span class="cap-plus">+</span> Tiger Aviation Video Reel</a></li>
+            <li><a href="tel:+8801684124223"><span class="cap-plus">+</span> Direct Telephone Inquiry</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Search Drawer -->
+    <div class="mega-drawer search-drawer" id="drawer-search" data-drawer-panel="search" aria-hidden="true">
+      <div class="search-inner">
+        <div class="search-input-wrap">
+          <input type="text" id="global-search-input" class="search-input" placeholder="SEARCH BAGRO SYSTEMS, PATENTS, PRESS..." autocomplete="off" />
+          <svg class="search-icon" width="20" height="20" aria-hidden="true"><use href="#icon-search" /></svg>
+        </div>
+        <div id="search-results" class="search-results"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <p class="eyebrow">SYSTEMS</p>
+      <ul class="mobile-links">
+        <li><a href="#system/ulka" data-system="ulka">ULKA <span>[INTERCEPTOR]</span></a></li>
+        <li><a href="#system/meghdoot" data-system="meghdoot">MEGHDOOT <span>[VTOL]</span></a></li>
+        <li><a href="#system/bagro-vision" data-system="bagro-vision">BAGRO-Vision <span>[AR HELMET]</span></a></li>
+        <li><a href="#system/shikra" data-system="shikra">SHIKRA <span>[TARGETING]</span></a></li>
+        <li><a href="#system/acharjo" data-system="acharjo">ACHARJO <span>[VOICE UAV]</span></a></li>
+      </ul>
+      <p class="eyebrow" style="margin-top:2rem;">COMPANY</p>
+      <ul class="mobile-links mobile-links-sm">
+        <li><a href="#recognition" data-scroll="recognition">Success Stories &amp; Press</a></li>
+        <li><a href="assets/brochure.pdf" download="BAGRO-Limited-Brochure.pdf">Download Brochure PDF</a></li>
+        <li><a href="tel:+8801684124223">+880 1684-124223</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Main Application Root -->
+  <main id="app-root">
+    <!-- ==================== VIEW A: HOMEPAGE ==================== -->
+    <div id="home-view" class="view-container">
+
+      <!-- SLICE 1: FULL-BLEED CINEMATIC HOME HERO (96svh) -->
+      <section class="home-hero">
+        <div class="hero-media-wrap">
+          <video class="hero-media hero-video" src="assets/hero-bg.mp4" poster="assets/hero-bagro.jpg" autoplay muted loop playsinline preload="auto"></video>
+          <div class="scrim-bottom"></div>
+          <div class="hero-vignette"></div>
+        </div>
+
+        <!-- Subtle aerospace HUD frame markings -->
+        <div class="hero-telemetry-top" aria-hidden="true">
+          <span class="mono-meta">BD // INDIGENOUS UAV SYSTEMS</span>
+          <span class="mono-meta">23.8103° N · 90.4125° E</span>
+        </div>
+
+        <div class="hero-content grid-12">
+          <div class="hero-headline-col">
+            <p class="eyebrow hero-eyebrow reveal-up">BENGAL AUTOMATION &amp; GENERAL RESEARCH ORGANISATION LIMITED</p>
+            <h1 class="hero-title reveal-up">Automate.<br />Defend.<br />Survive.</h1>
+          </div>
+          <div class="hero-meta-col reveal-up">
+            <p class="hero-lead">Indigenous unmanned aerial systems, tactical augmented reality, precision targeting AI, and patented Bengali voice-command autonomy built in Bangladesh.</p>
+            <div class="hero-actions">
+              <a href="#systems" class="link-btn link-btn-lg" data-scroll="systems">
+                <span>Explore Systems</span>
+                <svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg>
+              </a>
+              <a href="assets/brochure.pdf" download="BAGRO-Limited-Brochure.pdf" class="link-btn secondary">
+                <span>Download Brochure</span>
+              </a>
+            </div>
+          </div>
+          <button type="button" class="circle-scroll-btn" data-scroll="systems" aria-label="Scroll to systems">
+            <svg width="16" height="16"><use href="#icon-arrow-down" /></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- SLICE 3: FEATURED PRODUCTS 12-COLUMN ASYMMETRIC BENTO MOSAIC -->
+      <section id="systems" class="featured-products-slice">
+        <div class="section-intro-bar grid-12">
+          <div class="col-span-6">
+            <p class="eyebrow">INDIGENOUS HARDWARE &amp; SOFTWARE PORTFOLIO</p>
+          </div>
+          <div class="col-span-6 text-right-desktop">
+            <span class="mono-meta">05 OPERATIONAL SYSTEMS // SELECT TO OPEN DOSSIER</span>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Tile 1: BAGRO-Vision (span 8 wide) -->
+          <article class="product-tile tile-span-8 tile-tall reveal-up" data-system="bagro-vision" tabindex="0" role="button">
+            <div class="tile-media">
+              <img src="assets/product-bagro-vision.jpg" alt="BAGRO-Vision Smart Tactical Augmented Reality Helmet" />
+              <div class="scrim-bottom"></div>
+            </div>
+            <div class="tile-header">
+              <span class="mono-tag">[SOLDIER · AR HUD]</span>
+              <span class="tile-index">01</span>
+            </div>
+            <div class="tile-footer">
+              <div>
+                <h2 class="tile-title">BAGRO-Vision</h2>
+                <p class="tile-sub">Arms soldiers with the eye of the tiger via real-time battlefield augmented reality.</p>
+              </div>
+              <span class="tile-arrow" aria-hidden="true"><svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg></span>
+            </div>
+          </article>
+
+          <!-- Tile 2: ULKA (span 4 square) -->
+          <article class="product-tile tile-span-4 tile-tall reveal-up" data-system="ulka" tabindex="0" role="button">
+            <div class="tile-media">
+              <img src="assets/product-ulka.jpg" alt="ULKA High Speed Electric Interceptor UAV" />
+              <div class="scrim-bottom"></div>
+            </div>
+            <div class="tile-header">
+              <span class="mono-tag">[C-UAS · INTERCEPTOR]</span>
+              <span class="tile-index">02</span>
+            </div>
+            <div class="tile-footer">
+              <div>
+                <h2 class="tile-title">ULKA</h2>
+                <p class="tile-sub">High-speed electric surface-to-air interceptor defeating enemy helicopters and kamikaze drones.</p>
+              </div>
+              <span class="tile-arrow" aria-hidden="true"><svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg></span>
+            </div>
+          </article>
+
+          <!-- Tile 3: MEGHDOOT (span 4) -->
+          <article class="product-tile tile-span-4 reveal-up" data-system="meghdoot" tabindex="0" role="button">
+            <div class="tile-media">
+              <img src="assets/product-meghdoot.jpg" alt="MEGHDOOT Tail-sitter VTOL Delivery Drone" />
+              <div class="scrim-bottom"></div>
+            </div>
+            <div class="tile-header">
+              <span class="mono-tag">[VTOL · LOGISTICS]</span>
+              <span class="tile-index">03</span>
+            </div>
+            <div class="tile-footer">
+              <div>
+                <h2 class="tile-title">MEGHDOOT</h2>
+                <p class="tile-sub">Zero dead-weight tail-sitter VTOL delivering emergency medical supplies at extended range.</p>
+              </div>
+              <span class="tile-arrow" aria-hidden="true"><svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg></span>
+            </div>
+          </article>
+
+          <!-- Tile 4: SHIKRA (span 4) -->
+          <article class="product-tile tile-span-4 reveal-up" data-system="shikra" tabindex="0" role="button">
+            <div class="tile-media">
+              <img src="assets/product-shikra.jpg" alt="SHIKRA Precision Targeting System" />
+              <div class="scrim-bottom"></div>
+            </div>
+            <div class="tile-header">
+              <span class="mono-tag">[CV-AI · TARGETING]</span>
+              <span class="tile-index">04</span>
+            </div>
+            <div class="tile-footer">
+              <div>
+                <h2 class="tile-title">SHIKRA</h2>
+                <p class="tile-sub">Indexed computer-vision target lock minimizing collateral damage with single-key selection.</p>
+              </div>
+              <span class="tile-arrow" aria-hidden="true"><svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg></span>
+            </div>
+          </article>
+
+          <!-- Tile 5: ACHARJO (span 4) -->
+          <article class="product-tile tile-span-4 reveal-up" data-system="acharjo" tabindex="0" role="button">
+            <div class="tile-media">
+              <img src="assets/product-acharjo.jpg" alt="ACHARJO Bangla Voice Command Drone" />
+              <div class="scrim-bottom"></div>
+            </div>
+            <div class="tile-header">
+              <span class="mono-tag">[PATENTED · ASR-BN]</span>
+              <span class="tile-index">05</span>
+            </div>
+            <div class="tile-footer">
+              <div>
+                <h2 class="tile-title">ACHARJO</h2>
+                <p class="tile-sub">Patented Bengali speech-command system enabling intuitive hands-free drone operations.</p>
+              </div>
+              <span class="tile-arrow" aria-hidden="true"><svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg></span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SLICE 4: SPACER SLICE (64px pitch black) -->
+      <div class="spacer-xl" aria-hidden="true"></div>
+
+      <!-- SLICE 5: ARSENAL / CORE ARCHITECTURE BAND (#8E9291 Industrial Slate Gray) -->
+      <section class="arsenal-slice">
+        <div class="arsenal-header grid-12">
+          <div class="col-span-6">
+            <p class="eyebrow dark-eyebrow">CORE TECHNOLOGY &amp; APPLICATIONS</p>
+          </div>
+          <div class="col-span-6 text-right-desktop">
+            <span class="mono-meta dark-mono">HOVER TO INSPECT · CLICK TO OPEN ARCHITECTURE</span>
+          </div>
+        </div>
+
+        <!-- Arsenal Row 1: SHIKRA -->
+        <article class="arsenal-item" data-system="shikra" tabindex="0" role="button">
+          <div class="arsenal-sweep" aria-hidden="true"></div>
+          <div class="arsenal-inner grid-12">
+            <div class="arsenal-text-col">
+              <p class="arsenal-subtitle">ENHANCED TARGET RECOGNITION &amp; NUMERIC INDEXING</p>
+              <h3 class="arsenal-title">SHIKRA<span class="tm">™</span></h3>
+              <p class="arsenal-desc">Numbers every detected target on the operator HUD ([0], [1], [2]) for instantaneous lock-on, reducing cognitive load and minimizing collateral damage.</p>
+              <span class="link-btn arsenal-cta">
+                <span>Inspect Targeting HUD</span>
+                <svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg>
+              </span>
+            </div>
+            <div class="arsenal-media-col">
+              <div class="arsenal-cutaway">
+                <img src="assets/product-shikra.jpg" alt="SHIKRA Target Recognition Interface" />
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Arsenal Row 2: ACHARJO -->
+        <article class="arsenal-item" data-system="acharjo" tabindex="0" role="button">
+          <div class="arsenal-sweep" aria-hidden="true"></div>
+          <div class="arsenal-inner grid-12">
+            <div class="arsenal-text-col">
+              <p class="arsenal-subtitle">PATENT ACCEPTED · MINISTRY OF INDUSTRIES, GoB · BENGALI SPEECH AUTONOMY</p>
+              <h3 class="arsenal-title">ACHARJO<span class="tm">™</span></h3>
+              <p class="arsenal-desc">Official patent accepted and granted by the Government of Bangladesh. Native Bengali voice-command architecture ("চালক: উপরে যাও") enabling hands-free UAV operations across civil and military missions.</p>
+              <span class="link-btn arsenal-cta">
+                <span>Launch Voice Telemetry</span>
+                <svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg>
+              </span>
+            </div>
+            <div class="arsenal-media-col">
+              <div class="arsenal-cutaway">
+                <img src="assets/product-acharjo.jpg" alt="ACHARJO Voice Command UAV Platform" />
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- SLICE 6: NEWS & SUCCESS STORIES (#F1F0EA Warm Editorial Off-White) -->
+      <section id="recognition" class="news-slice">
+        <div class="news-header grid-12">
+          <div class="col-span-6">
+            <h4 class="news-section-title">Success Stories &amp; Press</h4>
+          </div>
+          <div class="col-span-6 news-header-right">
+            <a href="assets/brochure.pdf" download="BAGRO-Limited-Brochure.pdf" class="link-btn dark-link">
+              <span>Download Company Brochure</span>
+              <svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="news-rule"></div>
+
+        <!-- Highlighted Article Split -->
+        <article class="highlighted-article grid-12 reveal-up">
+          <div class="article-copy-col">
+            <span class="mono-meta dark-mono">MILITARY RECOGNITION // BANGLADESH ARMY</span>
+            <h5 class="article-headline">Recognized by the Chief of Army Staff for Advancing Indigenous UAV Capabilities</h5>
+            <p class="article-summary">Showcased at the Indigenous UAV Exhibition (<em>দেশীয়ভাবে তৈরি ইউএভি প্রদর্শনী</em>), BAGRO Limited received formal recognition and commendation from the Chief of Army Staff, Bangladesh Army, for pioneering sovereign unmanned aerial systems and tactical defense research.</p>
+            <a href="assets/brochure.pdf" download="BAGRO-Limited-Brochure.pdf" class="link-btn dark-link">
+              <span>Read Brochure Record</span>
+              <svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg>
+            </a>
+          </div>
+          <div class="article-media-col">
+            <div class="editorial-frame">
+              <img src="assets/editorial-showcase.jpg" alt="BAGRO Indigenous UAV Aerospace Prototyping Facility" />
+              <span class="frame-caption">INDIGENOUS UAV RESEARCH &amp; EXHIBITION ARCHIVE · BANGLADESH</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3-Column Press & Patent Hairline Strip -->
+        <div class="press-strip grid-12">
+          <div class="press-card reveal-up">
+            <span class="mono-meta dark-mono">01 // PATENT GRANT · GoB</span>
+            <h6 class="press-title">Ministry of Industries Patent Awarded for Bangla Voice Command Drone</h6>
+            <p class="press-copy">Official Government of Bangladesh patent granted to BAGRO Limited for inventing <strong>ACHARJO</strong>, enabling hands-free drone flight through native Bengali speech commands.</p>
+          </div>
+          <div class="press-card reveal-up">
+            <span class="mono-meta dark-mono">02 // PRINT MEDIA · PROTHOM ALO</span>
+            <h6 class="press-title">“বাংলা নির্দেশেই উড়বে ড্রোন” — National Business Feature</h6>
+            <p class="press-copy">Featured across leading national dailies including <strong>Prothom Alo</strong>, <strong>Bonik Barta</strong>, and <strong>Daily Campus</strong> for homegrown aerospace innovation.</p>
+          </div>
+          <div class="press-card reveal-up">
+            <span class="mono-meta dark-mono">03 // BROADCAST TELEVISION</span>
+            <h6 class="press-title">“বাংলা ভাষা শুনেই চলবে ড্রোন ‘আচার্য’” — Live TV Demonstrations</h6>
+            <p class="press-copy">Nationally broadcast on <strong>Somoy TV</strong>, <strong>Desh TV</strong>, and <strong>Channel 24</strong> showcasing live Bengali voice-controlled flight telemetry and UAV prototypes.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLICE 7: EDGE-TO-EDGE 50/50 MEDIA LINK SPLIT (#505544 Olive / #141514 Charcoal) -->
+      <section class="media-split-slice">
+        <div class="media-split-card split-olive">
+          <div class="split-top">
+            <div>
+              <p class="eyebrow">INDIGENOUS DEFENSE R&amp;D</p>
+              <h3 class="split-title">Automate.<br />Defend. Survive.</h3>
+              <a href="assets/brochure.pdf" download="BAGRO-Limited-Brochure.pdf" class="link-btn">
+                <span>Download Brochure PDF</span>
+                <svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg>
+              </a>
+            </div>
+            <span class="mono-meta">PT — 01 / 02</span>
+          </div>
+        </div>
+
+        <div class="media-split-card split-dark">
+          <div class="split-top">
+            <div>
+              <p class="eyebrow">FIELD TRIALS &amp; DEMONSTRATIONS</p>
+              <h3 class="split-title">Tiger Aviation<br />Flight Archive</h3>
+              <div class="split-links-row">
+                <a href="https://youtube.com/@tigeraviation" target="_blank" rel="noopener noreferrer" class="link-btn">
+                  <span>Watch on YouTube</span>
+                  <svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg>
+                </a>
+                <a href="https://www.facebook.com/share/1DLshdPjLV/" target="_blank" rel="noopener noreferrer" class="link-btn">
+                  <span>Facebook Updates</span>
+                  <svg class="arrow-tr"><use href="#icon-arrow-tr" /></svg>
+                </a>
+              </div>
+            </div>
+            <span class="mono-meta">PT — 02 / 02</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== VIEW B: ANDURIL /ROADRUNNER-STYLE PRODUCT DOSSIER ==================== -->
+    <div id="product-view" class="view-container is-hidden" aria-hidden="true">
+      <!-- Dynamically rendered by app.js with all 6 Anduril Product Slices -->
+    </div>
+  </main>
+
+  <!-- SLICE 8: GLOBAL FOOTER (#010101, 12-column grid) -->
+  <footer class="site-footer">
+    <div class="footer-top grid-12">
+      <div class="footer-brand-col">
+        <a href="#home" class="brand-link" data-nav="home">
+          <img class="footer-logo-mark" src="assets/footer-logo.png" alt="BAGRO Limited emblem" />
+        </a>
+        <p class="footer-legal-name">Bengal Automation &amp; General Research Organisation Limited</p>
+        <p class="footer-tagline">AUTOMATE · DEFEND · SURVIVE · BANGLADESH</p>
+      </div>
+
+      <div class="footer-col">
+        <p class="eyebrow footer-col-title">SYSTEMS</p>
+        <ul class="footer-list">
+          <li><a href="#system/ulka" data-system="ulka">ULKA Interceptor</a></li>
+          <li><a href="#system/meghdoot" data-system="meghdoot">MEGHDOOT VTOL</a></li>
+          <li><a href="#system/bagro-vision" data-system="bagro-vision">BAGRO-Vision</a></li>
+          <li><a href="#system/shikra" data-system="shikra">SHIKRA Targeting</a></li>
+          <li><a href="#system/acharjo" data-system="acharjo">ACHARJO Voice Drone</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="eyebrow footer-col-title">COMPANY</p>
+        <ul class="footer-list">
+          <li><a href="#recognition" data-scroll="recognition">Success Stories</a></li>
+          <li><a href="#recognition" data-scroll="recognition">GoB Patent Grant</a></li>
+          <li><a href="#recognition" data-scroll="recognition">Bangladesh Army Recognition</a></li>
+          <li><a href="assets/brochure.pdf" download="BAGRO-Limited-Brochure.pdf">Company Brochure (PDF)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="eyebrow footer-col-title">SOCIAL</p>
+        <ul class="footer-list">
+          <li><a href="https://youtube.com/@tigeraviation" target="_blank" rel="noopener noreferrer">YouTube (@tigeraviation)</a></li>
+          <li><a href="https://www.facebook.com/share/1DLshdPjLV/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://bagroltd.com" target="_blank" rel="noopener noreferrer">bagroltd.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom grid-12">
+      <div class="footer-copyright">
+        <span>Copyright &copy; 2026 BAGRO LIMITED. All rights reserved.</span>
+        <span class="footer-sep">/</span>
+        <span>Dhaka, Bangladesh</span>
+      </div>
+      <div class="footer-contact">
+        <span class="eyebrow">CONTACT</span>
+        <a href="tel:+8801684124223" class="footer-phone">+880 1684-124223</a>
+        <span class="footer-sep">·</span>
+        <a href="https://bagroltd.com" target="_blank" rel="noopener noreferrer" class="footer-phone">www.bagroltd.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
